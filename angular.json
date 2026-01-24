@@ -31,7 +31,12 @@
             ],
             "styles": [
               "projects/dev/src/styles.scss"
-            ]
+            ],
+            "server": "projects/dev/src/main.server.ts",
+            "outputMode": "server",
+            "ssr": {
+              "entry": "projects/dev/src/server.ts"
+            }
           },
           "configurations": {
             "production": {

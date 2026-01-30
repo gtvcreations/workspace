@@ -24,16 +24,10 @@
   "files": [],
   "references": [
     {
-      "path": "./projects/dev/tsconfig.app.json"
+      "path": "./projects/unit-converter/tsconfig.app.json"
     },
     {
-      "path": "./projects/dev/tsconfig.spec.json"
-    },
-    {
-      "path": "./projects/css/tsconfig.app.json"
-    },
-    {
-      "path": "./projects/css/tsconfig.spec.json"
+      "path": "./projects/unit-converter/tsconfig.spec.json"
     }
   ]
 }

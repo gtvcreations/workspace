@@ -6,36 +6,36 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "dev": {
+    "unit-converter": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
           "style": "scss"
         }
       },
-      "root": "projects/dev",
-      "sourceRoot": "projects/dev/src",
+      "root": "projects/unit-converter",
+      "sourceRoot": "projects/unit-converter/src",
       "prefix": "app",
       "architect": {
         "build": {
           "builder": "@angular/build:application",
           "options": {
-            "browser": "projects/dev/src/main.ts",
-            "tsConfig": "projects/dev/tsconfig.app.json",
+            "browser": "projects/unit-converter/src/main.ts",
+            "tsConfig": "projects/unit-converter/tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
               {
                 "glob": "**/*",
-                "input": "projects/dev/public"
+                "input": "projects/unit-converter/public"
               }
             ],
             "styles": [
-              "projects/dev/src/styles.scss"
+              "projects/unit-converter/src/styles.scss"
             ],
-            "server": "projects/dev/src/main.server.ts",
+            "server": "projects/unit-converter/src/main.server.ts",
             "outputMode": "server",
             "ssr": {
-              "entry": "projects/dev/src/server.ts"
+              "entry": "projects/unit-converter/src/server.ts"
             }
           },
           "configurations": {
@@ -66,78 +66,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "dev:build:production"
+              "buildTarget": "unit-converter:build:production"
             },
             "development": {
-              "buildTarget": "dev:build:development"
-            }
-          },
-          "defaultConfiguration": "development"
-        },
-        "test": {
-          "builder": "@angular/build:unit-test"
-        }
-      }
-    },
-    "css": {
-      "projectType": "application",
-      "schematics": {},
-      "root": "projects/css",
-      "sourceRoot": "projects/css/src",
-      "prefix": "app",
-      "architect": {
-        "build": {
-          "builder": "@angular/build:application",
-          "options": {
-            "browser": "projects/css/src/main.ts",
-            "tsConfig": "projects/css/tsconfig.app.json",
-            "assets": [
-              {
-                "glob": "**/*",
-                "input": "projects/css/public"
-              }
-            ],
-            "styles": [
-              "projects/css/src/styles.css"
-            ],
-            "server": "projects/css/src/main.server.ts",
-            "outputMode": "server",
-            "ssr": {
-              "entry": "projects/css/src/server.ts"
-            }
-          },
-          "configurations": {
-            "production": {
-              "budgets": [
-                {
-                  "type": "initial",
-                  "maximumWarning": "500kB",
-                  "maximumError": "1MB"
-                },
-                {
-                  "type": "anyComponentStyle",
-                  "maximumWarning": "4kB",
-                  "maximumError": "8kB"
-                }
-              ],
-              "outputHashing": "all"
-            },
-            "development": {
-              "optimization": false,
-              "extractLicenses": false,
-              "sourceMap": true
-            }
-          },
-          "defaultConfiguration": "production"
-        },
-        "serve": {
-          "builder": "@angular/build:dev-server",
-          "configurations": {
-            "production": {
-              "buildTarget": "css:build:production"
-            },
-            "development": {
-              "buildTarget": "css:build:development"
+              "buildTarget": "unit-converter:build:development"
             }
           },
           "defaultConfiguration": "development"
